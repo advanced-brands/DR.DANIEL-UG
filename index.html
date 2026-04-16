@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DR.DANIEL UG</title>
+
+<link rel="stylesheet" href="styles.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Playfair+Display:wght@500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-content">
+        <h1>DR.DANIEL UG</h1>
+        <p>ORTHOPEDIC| SKIN CARE | CHARITY</p>
+        
+        <p>Start your journey to a beautiful skin with me</p>
+        <p>+256771816502/+256703281232</p>
+        <button onclick="scrollToProducts()">Shop PRODUCTS</button>
+    </div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="products" id="products">
+    <h2>PRODUCTS</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <img src="images/acne soap.PNG">
+            <h3>ACNE SOAP</h3>
+            <p>FOR TREATING ACNE</p>
+            <span>100,000/=UGX</span>
+            <button onclick="addToCart('ACNE SOAP',100000)">Add</button>
+        </div>
+
+        <div class="card">
+            <img src="images/serum.PNG">
+            <h3>SKIN SERUM</h3>
+            <p>FOR TREATING SKIN CONDITIONS</p>
+            <span>95,000/=UGX</span>
+            <button onclick="addToCart('SKIN SERUM',95000)">Add</button>
+        </div>
+
+        <div class="card">
+            <img src="images/spot correcting cream.PNG">
+            <h3>SPOT CORRECTING CREAM</h3>
+            <p>FOR TREATING DARK CIRCLES AND SPOTS</p>
+            <span>85,000/=UGX</span>
+            <button onclick="addToCart('SPOT CORRECTING CREAM',85000)">Add</button>
+        </div>
+
+        <div class="card">
+            <img src="images/oil free moisturizer.jfif">
+            <h3>OIL-FREE MOISTURIZER</h3>
+            <p>FOR OILY AND ACNE-PRONE SKIN</p>
+            <span>95,000/=UGX</span>
+            <button onclick="addToCart('OIL-FREE MOISTURIZER',95000)">Add</button>
+        </div>
+
+    </div>
+</section>
+
+<!-- CART BAR -->
+<div class="cart-bar">
+    <div>
+        🛒 <span id="count">0</span> items
+    </div>
+    <div>
+        Total: UGX <span id="total">0</span>
+    </div>
+    <button onclick="checkout()">Order Now</button>
+</div>
+
+<!-- FOOTER -->
+<footer>
+    <h3>DR.DANIEL UG</h3>
+    
+    <p>📞 +256771816502/+256703281232</p>
+    <p>© 2026 DR.DANIEL UG. All rights reserved.</p>
+    <a href="https://advanced-brands.github.io/Portfolio/" class="footer-brand-logo" target="_blank"><img src="images/AB logo.png" alt="Advanced Brands"></a>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
