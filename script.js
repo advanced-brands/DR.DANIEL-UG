@@ -23,7 +23,7 @@ function checkout() {
 
     message += `\nTotal: UGX ${total}`;
 
-    let url = `https://wa.me/256771816502?text=${encodeURIComponent(message)}`;
+    let url = `https://wa.me/256703281232?text=${encodeURIComponent(message)}`;
     window.open(url, "_blank");
 }
 
